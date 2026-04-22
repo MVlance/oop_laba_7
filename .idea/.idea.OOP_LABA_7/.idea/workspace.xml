@@ -4,16 +4,7 @@
     <projectFile>Laba_test.App/Laba_test.App.csproj</projectFile>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="87e6e31b-53e5-416c-8e83-4b88ee137337" name="Changes" comment="first commit">
-      <change afterPath="$PROJECT_DIR$/CustomDataStructures" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Lab7_DataStructures/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Lab7_DataStructures/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.OOP_LABA_7/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.OOP_LABA_7/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.OOP_LABA_7/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.OOP_LABA_7/.idea/indexLayout.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.OOP_LABA_7/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CustomDataStructures/DoubleLinkedList.cs" beforeDir="false" afterPath="$PROJECT_DIR$/CustomDataStructures/DoubleLinkedList.cs" afterDir="false" />
-    </list>
+    <list default="true" id="87e6e31b-53e5-416c-8e83-4b88ee137337" name="Changes" comment="first commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -95,7 +86,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1771763681228</updated>
-      <workItem from="1776851503409" duration="641000" />
+      <workItem from="1776851503409" duration="941000" />
     </task>
     <task id="LOCAL-00001" summary="first commit">
       <option name="closed" value="true" />
@@ -105,7 +96,31 @@
       <option name="project" value="LOCAL" />
       <updated>1776851616199</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1776852243703</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1776852243703</updated>
+    </task>
+    <task id="LOCAL-00003" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1776852286292</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1776852286292</updated>
+    </task>
+    <task id="LOCAL-00004" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1776852361877</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1776852361877</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
