@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "CustomDataStructures/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/CustomDataStructures.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CustomDataStructures.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CustomDataStructures/1.0.0": {
+      "type": "project",
+      "path": "../CustomDataStructures/CustomDataStructures.csproj",
+      "msbuildProject": "../CustomDataStructures/CustomDataStructures.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "CustomDataStructures >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\User\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\системные папки\\Downloads\\Lab7_DataStructures\\Laba_test.App\\Laba_test.App.csproj",
+      "projectName": "Laba_test.App",
+      "projectPath": "D:\\системные папки\\Downloads\\Lab7_DataStructures\\Laba_test.App\\Laba_test.App.csproj",
+      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+      "outputPath": "D:\\системные папки\\Downloads\\Lab7_DataStructures\\Laba_test.App\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "D:\\системные папки\\Downloads\\Lab7_DataStructures\\NuGet.Config",
+        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "D:\\tmp\\nuget-local": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\системные папки\\Downloads\\Lab7_DataStructures\\CustomDataStructures\\CustomDataStructures.csproj": {
+              "projectPath": "D:\\системные папки\\Downloads\\Lab7_DataStructures\\CustomDataStructures\\CustomDataStructures.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
